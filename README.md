@@ -1,26 +1,28 @@
-# Academic Portfolio
+# Cosmology Academic Portfolio
 
-A responsive, static academic portfolio published with GitHub Pages.
+A responsive, dark-first static website for an evolving academic portfolio in cosmology, dark energy and black-hole physics.
 
-## Website files
-- `index.html` — page content and sections
-- `styles.css` — colours, layout and responsive design
-- `script.js` — mobile navigation and resource search/filtering
-- `assets/work/` — add public versions of selected projects here
-- `assets/resources/` — add study notes, guides and other resources here
-- `assets/academic-cv.pdf` — optional academic CV
-
-## Personalise the site
-1. Open `index.html` and replace text in square brackets, such as `[Your name]` and `[Your discipline]`.
-2. Add your strongest work to the Selected Work section. Explain the question, method, result and your contribution.
-3. Upload PDFs into `assets/work/` or `assets/resources/`, then replace the relevant file hints with links such as `<a href="assets/work/project-title.pdf">View project (PDF)</a>`.
-4. Add your CV as `assets/academic-cv.pdf` and replace the CV placeholder with a link.
-5. Commit your changes to the `main` branch. GitHub Pages will publish the updates.
-
-## Publish with GitHub Pages
-In this repository, open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select **main** and **/(root)**, then save. The site address should be:
-
+## Website
 https://AstrophysicsAleesha.github.io
 
-## Before sharing
-Only publish work you have permission to share. Check your university's copyright, assessment and academic-integrity rules. Credit collaborators and sources, and remove personal or confidential data, particularly from research involving participants.
+## Main files
+- `index.html` — homepage and portfolio sections
+- `styles.css` — colour palette, layout and responsive styling
+- `script.js` — mobile navigation, resource filters, interactive conceptual visual lab and CV print controls
+- `EDITING-GUIDE.md` — step-by-step instructions for changing personal details and adding content
+- `projects/` — separate pages for black-hole, dark-energy and cosmology projects
+- `assets/` — portrait and supporting media
+- `assets/work/` — public versions of selected project files
+- `assets/resources/` — study notes, guides and other resources
+
+## Included features
+Professional portrait slot, interactive conceptual cosmology visual lab, academic timeline, publications and preprints section, three separate project pages, expandable academic CV with print/save-to-PDF option, and searchable study resources.
+
+## Personalise the site
+Start with [EDITING-GUIDE.md](EDITING-GUIDE.md). Replace square-bracket placeholders in `index.html` and the project pages with accurate personal and academic details. Upload your portrait as `assets/portrait.jpg` and follow the guide to display it.
+
+## Publishing
+The site is designed for GitHub Pages from the `main` branch and repository root. Commits to `main` are published automatically after the Pages build completes.
+
+## Scientific accuracy and permissions
+The built-in visual lab is explicitly conceptual; it is not a numerical simulation, ray-traced model, scientific measurement or research result. Replace it with validated figures only when you have the underlying data, method and appropriate attribution. Before publishing assignments, slides, notes or research, check university sharing rules, copyright, co-author permissions and participant confidentiality.
