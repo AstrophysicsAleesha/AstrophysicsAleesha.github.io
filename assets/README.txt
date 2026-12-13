@@ -1,0 +1,1 @@
+PORTRAIT: Upload your professional photograph here as portrait.jpg. See EDITING-GUIDE.md for the HTML replacement instructions.\n\nPROJECTS AND RESOURCES: Add only files you have permission to publish. See the work/ and resources/ folders for their own notes.\n
