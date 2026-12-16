@@ -1,4 +1,6 @@
 'use strict';
+
+// Mobile navigation
 const menuButton = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('.site-nav');
 if (menuButton && navigation) {
@@ -12,6 +14,8 @@ if (menuButton && navigation) {
     navigation.classList.remove('open');
   }));
 }
+
+// Search and filter the resource library
 const search = document.querySelector('#resource-search');
 const filter = document.querySelector('#resource-filter');
 const cards = Array.from(document.querySelectorAll('.resource-card'));
@@ -34,6 +38,8 @@ if (search && filter) {
   search.addEventListener('input', filterResources);
   filter.addEventListener('change', filterResources);
 }
+
+// Interactive conceptual cosmology visualiser
 const vizButtons = Array.from(document.querySelectorAll('[data-viz]'));
 const blackHoleGraphic = document.querySelector('#viz-black-hole');
 const expansionGraphic = document.querySelector('#viz-expansion');
@@ -75,13 +81,6 @@ if (zoom && visualSvg) {
   zoom.addEventListener('input', updateZoom);
   updateZoom();
 }
-const printCvButton = document.querySelector('#print-cv');
-if (printCvButton) {
-  printCvButton.addEventListener('click', () => {
-    document.body.classList.add('printing-cv');
-    window.print();
-  });
-  window.addEventListener('afterprint', () => document.body.classList.remove('printing-cv'));
-}
+
 const year = document.querySelector('#year');
 if (year) year.textContent = String(new Date().getFullYear());
