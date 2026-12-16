@@ -1,85 +1,69 @@
 # Personalising your Cosmology Portfolio
 
-Your website is a static GitHub Pages site. Edit files in this repository; each commit to the main branch triggers a new published version.
+This guide maps the main content in `index.html` and explains how to keep the website current.
 
-## Quick editing workflow
+## Editing workflow
 1. Open https://github.com/AstrophysicsAleesha/AstrophysicsAleesha.github.io
-2. Select the file below.
-3. Click the pencil icon to edit.
-4. Make your changes and click Commit changes.
-5. Refresh https://astrophysicsaleesha.github.io after Pages has rebuilt.
+2. Open the file you want to change.
+3. Click the pencil icon.
+4. Edit the text or link.
+5. Click **Commit changes**. GitHub Pages publishes the new version after its build completes.
 
-## Where to change each detail
+## Your name and degree
+In `index.html`, search for `Aleesha Rose Cox`, `MPhys Physics and Astrophysics`, or `final-year MPhys`. Update the page title, introduction, portrait caption and footer as needed.
 
-### Your name and degree
-Open index.html and use Ctrl+F / Cmd+F to search for:
-- [Your name] — page title, homepage introduction, portrait caption, CV contact card and footer.
-- [degree / year] — homepage introduction.
-- [Degree title] — CV Education section.
-- [Your academic title] — portrait caption.
-Replace the square-bracket text with your actual details. Update each occurrence where it appears.
+## University and academic background
+Search for `University of Sheffield`, `June 2027`, `2023 — 2027`, and `Foundation Year`. The current page describes the MPhys as ongoing and expected to finish in June 2027. Do not change this to a completed qualification until it has been awarded.
 
-### University and academic background
-In index.html, search for:
-- [University] — homepage and academic profile.
-- [Course / Department] — hero metadata.
-- [Department / School], [Start year – expected / completion year] — timeline and CV.
-- [Previous education / qualification] — timeline.
-Put newest education first in the timeline.
+## Research interests
+Edit the four cards in the section with `id="research"`. Current themes are:
+- Dynamical dark energy and quintessence
+- CMB lensing, delensing and large-scale structure
+- Black holes and strong gravity
+- Observational astrophysics
 
-### Research interests
-In index.html, find the section headed Research interests (id=research). Edit the three cards:
-- Dark energy & expansion
-- Black holes & gravity
-- Cosmic structure
-Replace the descriptive square-bracket text with your specific questions, models, methods and topics. Also update the three items under CURRENT RESEARCH INTERESTS in the About section.
+The black-hole card describes academic interests and advanced training; it does not claim a completed black-hole research project.
 
-### Project titles and descriptions
-In index.html, find Selected projects (id=work). Edit each card's:
-- [Your black-hole project title]
-- [Your dark-energy project title]
-- [Your cosmology project title]
-- [YEAR], [Project type], [Module / context], method and skill tags, and short summary.
-The View project page links point to separate pages in projects/.
+## Project titles and descriptions
+Edit the cards in the section with `id="work"`. Full project pages are in the `projects/` folder:
+- `dark-energy-project.html` — ongoing MPhys thesis
+- `cosmology-project.html` — Gaia DR3 Cepheid analysis
+- `quantum-decoherence-project.html` — quantum information laboratory project
+- `xshooter-stellar-spectroscopy.html` — stellar spectroscopy
+- `ngc1313-hii-project.html` — H II region in NGC 1313
+- `black-hole-project.html` — black-hole interests and advanced training
 
-To edit a full project page, open:
-- projects/black-hole-project.html
-- projects/dark-energy-project.html
-- projects/cosmology-project.html
+Each page has sections for research question, context, methods, findings and your contribution. Keep thesis work labelled as ongoing until the dissertation is complete.
 
-Each page has placeholders for research question, background, methods, findings, your contribution and project files. Replace placeholders with accurate information.
+## Resource names and downloads
+Edit resource cards in the section with `id="resources"`. Each row has:
+- `data-type`: one of `notes`, `guides`, `methods`, or `reading` (used by the filters)
+- a heading, description and status
+- a file link, when a resource has been uploaded
 
-### Resource names
-In index.html, find Study resources (id=resources). Each resource is an element with class resource-card. Change its heading, description, category, year and file link. Keep data-type set to one of: notes, guides, methods, or reading, so the filters work.
-Upload PDFs into assets/resources/ and link them with a relative path, for example:
-<a href="assets/resources/your-file.pdf">Download PDF</a>
+Upload public PDFs into `assets/resources/`. Only add a download link after the file exists in that folder and is cleared for public sharing.
 
-### Navigation labels
-In index.html, edit the links inside the nav element with id=site-nav. Change the visible words in each anchor. Keep the href value pointing to the matching section id (the part after #), otherwise the link will not work.
+## Navigation labels
+Edit the anchors inside `<nav class="site-nav" id="site-nav">`. The visible words can change, but preserve the corresponding `href="#section-id"` so that each link still points to the correct section.
 
-### Contact information
-In index.html, find the Professional contact block inside id=cv and the final section id=contact. Replace:
-- [Your professional email]
-- [your.professional.email@example.com]
-- [LinkedIn / ORCID / Google Scholar]
-Only publish contact details you are comfortable making public. For a clickable email address, use:
-<a href="mailto:name@example.com">name@example.com</a>
+## Contact information
+The current contact block uses the email and ORCID shown on the CV. Search for `aleeshacox2003@gmail.com` and `0009-0000-8081-0449` to update them. The LinkedIn handle is plain text because the supplied CV gives the profile handle rather than a full URL; replace it with a clickable link once you confirm the exact profile URL.
 
-## Portrait
-Upload a professional image named portrait.jpg into assets/. Then, in index.html, find the element with class portrait-placeholder and replace it with:
-<img class="portrait-image" src="assets/portrait.jpg" alt="Portrait of [Your name]">
+## Professional portrait
+Upload the portrait image as `assets/portrait.jpg`. The About section already references this path:
+`<img class="portrait-image" src="assets/portrait.jpg" alt="Portrait of Aleesha Rose Cox">`
+
+## PDF CV
+Upload the public-safe CV as `assets/aleesha-cox-academic-cv.pdf`. The CV section already links to this filename. The public copy has the residential address and personal mobile number removed; the email, LinkedIn handle and ORCID remain. Do not upload the unredacted original CV unless you intentionally want those details public.
 
 ## Publications
-In index.html, find id=publications. Replace publication placeholders with real, verifiable citation details. Label peer-reviewed papers, preprints, conference contributions and dissertations accurately.
+Edit the section with `id="publications"` when a paper, preprint or proceedings contribution exists. Include the authors, full title, venue, year and DOI/arXiv link. Do not list coursework reports as peer-reviewed publications.
 
-## Academic timeline
-In index.html, find id=timeline. Replace each date, title, institution and description. Add or remove li entries as your academic journey grows.
+## Timeline
+Edit the ordered list in `id="timeline"`. Add newest milestones at the top or bottom as appropriate, and label future events as upcoming until they have taken place.
 
-## Interactive CV
-In index.html, find id=cv. Each expandable CV item is a details element. Edit the text inside its cv-detail div. Use Print / Save CV as PDF on the website to print only the CV section; choose Save as PDF in the print dialogue.
-
-## Change colours and layout
-Open styles.css. The five palette variables are at the top: --blaze-orange, --berry-lipstick, --royal-plum, --midnight-violet and --jungle-green. The black-first layout and component styles are in the later sections labelled Dark-first cosmology theme and Expanded cosmology portfolio features.
+## Colours and layout
+Open `styles.css`. The five palette variables are at the top: `--blaze-orange`, `--berry-lipstick`, `--royal-plum`, `--midnight-violet`, and `--jungle-green`. Most content styling is in the later blocks labelled dark-first cosmology theme and expanded cosmology portfolio features.
 
 ## Scientific accuracy and permissions
-The built-in research visual lab is explicitly conceptual, not numerical data or a physical simulation. Replace it with validated figures or simulations only when you have the data, method and attribution. Before publishing assignments, notes or research, check university sharing rules, copyright, co-author permissions and participant confidentiality.
+The visual lab is conceptual, not a numerical simulation or a plot of measured data. Replace it with validated results only when you have the underlying analysis and appropriate attribution. Check university sharing rules, copyright, source permissions and participant confidentiality before publishing reports, scripts or notes.
